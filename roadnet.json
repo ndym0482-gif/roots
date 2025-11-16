@@ -1,0 +1,16 @@
+{
+  "intersections": [
+    {
+      "id": "center",
+      "point": { "x": 0, "y": 0 },
+      "type": "traffic_light"
+    }
+  ],
+  "roads": [
+    { "id": "north", "points": [{"x": 0, "y": 100}, {"x": 0, "y": 0}] },
+    { "id": "south", "points": [{"x": 0, "y": -100}, {"x": 0, "y": 0}] },
+    { "id": "east",  "points": [{"x": 100, "y": 0}, {"x": 0, "y": 0}] },
+    { "id": "west",  "points": [{"x": -100, "y": 0}, {"x": 0, "y": 0}] }
+  ]
+}
+

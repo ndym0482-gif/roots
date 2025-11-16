@@ -1,0 +1,23 @@
+[
+  { "vehicle": "car", "route": ["north","center","south"], "interval": 2 },
+  { "vehicle": "car", "route": ["north","center","south"], "interval": 2 },
+  { "vehicle": "car", "route": ["north","center","south"], "interval": 2 },
+  { "vehicle": "car", "route": ["north","center","south"], "interval": 2 },
+
+  { "vehicle": "car", "route": ["south","center","north"], "interval": 2 },
+  { "vehicle": "car", "route": ["south","center","north"], "interval": 2 },
+  { "vehicle": "car", "route": ["south","center","north"], "interval": 2 },
+  { "vehicle": "car", "route": ["south","center","north"], "interval": 2 },
+
+  { "vehicle": "car", "route": ["east","center","west"], "interval": 2 },
+  { "vehicle": "car", "route": ["east","center","west"], "interval": 2 },
+  { "vehicle": "car", "route": ["east","center","west"], "interval": 2 },
+  { "vehicle": "car", "route": ["east","center","west"], "interval": 2 },
+
+  { "vehicle": "car", "route": ["west","center","east"], "interval": 2 },
+  { "vehicle": "car", "route": ["west","center","east"], "interval": 2 },
+  { "vehicle": "car", "route": ["west","center","east"], "interval": 2 },
+  { "vehicle": "car", "route": ["west","center","east"], "interval": 2 }
+]
+
+

@@ -1,0 +1,6 @@
+{
+  "interval": 1.0,
+  "seed": 0,
+  "roadnetFile": "roadnet.json",
+  "flowFile": "flow.json"
+}
